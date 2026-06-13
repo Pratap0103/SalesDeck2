@@ -30,16 +30,10 @@ import SalesTeam from './pages/SalesTeam';
 import Reports from './pages/Reports';
 import Targets from './pages/Targets';
 import Quotations from './pages/Quotations';
-import PurchaseManagement from './pages/PurchaseManagement';
 import Payments from './pages/Payments';
 import Expenses from './pages/Expenses';
-import Tasks from './pages/Tasks';
-import CompetitorAnalysis from './pages/CompetitorAnalysis';
 import CustomerFeedback from './pages/CustomerFeedback';
 import Promotions from './pages/Promotions';
-import Commission from './pages/Commission';
-import PriceList from './pages/PriceList';
-import TerritoryManagement from './pages/TerritoryManagement';
 import Documents from './pages/Documents';
 import Notifications from './pages/Notifications';
 import SalesPipeline from './pages/SalesPipeline';
@@ -96,18 +90,12 @@ function App() {
           <Route path="reports" element={<Reports />} />
           <Route path="targets" element={<Targets />} />
           <Route path="quotations" element={<Quotations />} />
-          <Route path="purchases" element={<PurchaseManagement />} />
           <Route path="payments" element={<Payments />} />
           <Route path="expenses" element={<Expenses />} />
-          <Route path="tasks" element={<Tasks />} />
           <Route path="calendar" element={<AppCalendar />} />
           <Route path="pipeline" element={<SalesPipeline />} />
-          <Route path="competitors" element={<CompetitorAnalysis />} />
           <Route path="feedback" element={<CustomerFeedback />} />
           <Route path="promotions" element={<Promotions />} />
-          <Route path="rates" element={<PriceList />} />
-          <Route path="territory" element={<TerritoryManagement />} />
-          <Route path="commissions" element={<Commission />} />
           <Route path="help" element={<HelpSupport />} />
 
           {/* Phase 5: Advanced & AI Modules */}

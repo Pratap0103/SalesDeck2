@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/Card';
 import { Badge } from '../components/ui/Badge';
-import { Package, ArrowDownToLine, ArrowUpToLine, AlertCircle } from 'lucide-react';
+import { Package, ArrowDownToLine, ArrowUpToLine, AlertCircle, Plus } from 'lucide-react';
 import DataTable from '../components/ui/DataTable';
 
 const Inventory = () => {

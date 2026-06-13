@@ -25,7 +25,6 @@ const navGroups = [
       { name: 'Leads Details', path: '/leads', icon: Users },
       { name: 'Customers & Clients', path: '/clients', icon: UserCheck },
       { name: 'Customer Feedback', path: '/feedback', icon: HeartHandshake },
-      { name: 'Competitor Analysis', path: '/competitors', icon: ShieldAlert },
     ]
   },
   {
@@ -43,18 +42,13 @@ const navGroups = [
       { name: 'Inventory', path: '/inventory', icon: Package },
       { name: 'Vendors List', path: '/vendors', icon: Briefcase },
       { name: 'Golden Vendors', path: '/golden-vendors', icon: Award },
-      { name: 'Purchase Management', path: '/purchases', icon: FileBox },
-      { name: 'Rate Master', path: '/rates', icon: Tags },
     ]
   },
   {
     title: 'Team & Operations',
     items: [
       { name: 'Sales Team', path: '/team', icon: Search },
-      { name: 'Territory Management', path: '/territory', icon: Map },
-      { name: 'Commissions', path: '/commissions', icon: Coins },
       { name: 'Expenses', path: '/expenses', icon: CreditCard },
-      { name: 'Tasks & Activities', path: '/tasks', icon: CalendarCheck },
       { name: 'Calendar', path: '/calendar', icon: CalendarDays },
     ]
   },
